@@ -1,0 +1,14 @@
+name: firewall
+description: pulumi managed firewall
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python
+packages:
+  proxmoxve: proxmoxve@7.0.0
+
